@@ -1,0 +1,8 @@
+[package]
+name = "ara1487"
+version = "1.0.0"
+edition = "2021"
+description = "Human Spaceflight Timeline: milestones, gaps and eras. Trilingual EN/PT/ES, zero dependencies."
+license = "MIT"
+
+[dependencies]
