@@ -1,0 +1,52 @@
+[
+  {
+    "year": 1961,
+    "title": "Yuri Gagarin, first human in space (Vostok 1)",
+    "crew": 1
+  },
+  {
+    "year": 1963,
+    "title": "Valentina Tereshkova, first woman in space",
+    "crew": 1
+  },
+  {
+    "year": 1965,
+    "title": "Alexei Leonov, first spacewalk",
+    "crew": 2
+  },
+  {
+    "year": 1969,
+    "title": "Apollo 11, first Moon landing",
+    "crew": 3
+  },
+  {
+    "year": 1971,
+    "title": "Salyut 1, first space station",
+    "crew": 3
+  },
+  {
+    "year": 1981,
+    "title": "STS-1, first Space Shuttle flight",
+    "crew": 2
+  },
+  {
+    "year": 1998,
+    "title": "ISS first module (Zarya) launched",
+    "crew": 0
+  },
+  {
+    "year": 2003,
+    "title": "Shenzhou 5, China crewed flight",
+    "crew": 1
+  },
+  {
+    "year": 2020,
+    "title": "Crew Dragon Demo-2, commercial crew",
+    "crew": 2
+  },
+  {
+    "year": 2024,
+    "title": "Polaris Dawn, first commercial spacewalk",
+    "crew": 4
+  }
+]
